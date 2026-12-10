@@ -7,7 +7,7 @@ div.allthings {
     overflow-x: hidden;
     opacity: 1;
     color: rgb(248, 248, 248);
-    display:block;
+    display: block;
 }
 
 canvas {
@@ -15,6 +15,60 @@ canvas {
     top:0;
     left:0;
 }
+
+.hidden {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed; 
+    height: auto;
+    /* max-height: 10%; */
+    /* margin: auto; */
+    object-fit: contain;
+}
+
+.rectangle {
+    margin-left: 20%;
+    height: 10%;
+    width: 10%;
+    background-color: #dfb7ff;
+}
+
+.divvy:hover + .hidden {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 30%;
+    height: auto;
+    /* color: red; */
+}
+
+#dollsong_bg {
+    display: flex;
+    position: fixed;
+    align-items: center;
+    /* align-self: center; */
+    /* justify-content: center; */
+    min-width: 100vw;
+    z-index: -1;
+    min-height: max-content;
+    /* left: 0; */
+    /* bottom: 0; */
+    /* min-height: 100vh; */
+}
+
+.dollsongcolors {
+  animation: color-change 1.5s infinite;
+}
+
+@keyframes color-change {
+  0% { color :rgb(213, 33, 1);}
+  33% { color: rgb(241, 145, 0); }
+  67% { color: rgb(241, 225, 0); }
+  100% { color: rgb(213, 33, 1); }
+}
+
+
 
 /* div.bgimage {
     background-image: url(public/alosinggame.JPG);
@@ -28,6 +82,14 @@ canvas {
     left:0;
 } */
 
+/* only for dollsong */
+h1 {
+    /* margin-top: 40vh;
+    margin-left: 40vw; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
 
 h4 {
@@ -110,7 +172,7 @@ a:hover {
     filter: brightness(80%) contrast(110%) hue-rotate(0deg);
 }
 
-@media (max-width:800px) {
+/* @media (max-width:800px) {
     #myfaceface {
         display:inline; 
         width: 100%; 
@@ -132,7 +194,7 @@ a:hover {
     #spo_emb {
         width: 650;
     }
-}
+} */
 
 body {
     padding: 0;
