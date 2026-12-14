@@ -16,14 +16,46 @@ canvas {
     left:0;
 }
 
-.hidden {
+.hidden1 {
     display: none;
-    justify-content: center;
-    align-items: center;
-    position: fixed; 
-    height: auto;
-    /* max-height: 10%; */
-    /* margin: auto; */
+    width: auto;
+    object-fit: contain;
+}
+
+.hidden2 {
+    display: none;
+    width: auto;
+    object-fit: contain;
+}
+
+.hidden3 {
+    display: none;
+    width: auto;
+    object-fit: contain;
+}
+.hidden4 {
+    display: none;
+    width: auto;
+    object-fit: contain;
+}
+.hidden5 {
+    display: none;
+    width: auto;
+    object-fit: contain;
+}
+.hidden6 {
+    display: none;
+    width: auto;
+    object-fit: contain;
+}
+.hidden7 {
+    display: none;
+    width: auto;
+    object-fit: contain;
+}
+.hidden8 {
+    display: none;
+    width: auto;
     object-fit: contain;
 }
 
@@ -32,16 +64,85 @@ canvas {
     height: 10%;
     width: 10%;
     background-color: #dfb7ff;
+    
 }
 
-.divvy:hover + .hidden {
+.divvy:hover + .hidden1 {
     display: flex;
     justify-content: center;
     align-items: center;
-    max-width: 30%;
-    height: auto;
-    /* color: red; */
+    margin: 0;
+    width: 30%;
+    mix-blend-mode:overlay;
 }
+
+.divvy2:hover + .hidden2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    width: 30%;
+    bottom: 10%;
+    right: -10%;
+    mix-blend-mode:lighten;
+}
+
+.divvy3:hover + .hidden3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    mix-blend-mode:hard-light;
+}
+
+.divvy4:hover + .hidden4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    mix-blend-mode:overlay;
+}
+
+/* videos */
+.divvy5:hover + .hidden5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    mix-blend-mode:overlay;
+}
+
+.divvy6:hover + .hidden6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    mix-blend-mode:overlay;
+}
+.divvy7:hover + .hidden7 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    mix-blend-mode:overlay;
+}
+.divvy8:hover + .hidden8 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    mix-blend-mode:difference;
+}
+
+
+
+
+
+
+
+
+
+
 
 #dollsong_bg {
     display: flex;
@@ -52,9 +153,7 @@ canvas {
     min-width: 100vw;
     z-index: -1;
     min-height: max-content;
-    /* left: 0; */
-    /* bottom: 0; */
-    /* min-height: 100vh; */
+
 }
 
 .dollsongcolors {
@@ -213,3 +312,19 @@ html {
     align-items: center;
     margin: 0 auto;
 }
+
+/* @media (max-width:1015px) {
+    .body {background-size: 1015px}
+}
+@media (min-width:1016px) {
+    .body {width: 1016px;
+    }
+} */
+
+/* @media (max-height:1683px) {
+    .body {background-size: 1683px}
+}
+@media (min-width:1684px) {
+    .body {background-size: cover;
+    }
+} */
