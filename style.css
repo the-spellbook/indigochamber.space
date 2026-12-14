@@ -58,6 +58,11 @@ canvas {
     width: auto;
     object-fit: contain;
 }
+.hidden9 {
+    display: none;
+    width: auto;
+    object-fit: contain;
+}
 
 .rectangle {
     margin-left: 20%;
@@ -127,6 +132,13 @@ canvas {
     mix-blend-mode:overlay;
 }
 .divvy8:hover + .hidden8 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    mix-blend-mode:difference;
+}
+.divvy9:hover + .hidden9 {
     display: flex;
     justify-content: center;
     align-items: center;
