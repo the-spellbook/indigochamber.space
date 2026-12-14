@@ -89,7 +89,7 @@ canvas {
     width: 30%;
     bottom: 10%;
     right: -10%;
-    mix-blend-mode:lighten;
+    mix-blend-mode:overlay;
 }
 
 .divvy3:hover + .hidden3 {
